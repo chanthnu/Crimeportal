@@ -36,7 +36,7 @@ A web-based Crime Portal developed using Java and Spring Boot to manage crime-re
 ![Home Page](screenshot/home.png)
 ![police page Page](screenshot/add-crime.png)
 ![view crime Page](screenshot/view-crime.png)
-![update crime Page](screenshot/update-crime.png)
+![update crime Page](screenshot/upodate-crime.png)
 
 
 ## ⚙️ Installation and Setup
