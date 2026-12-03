@@ -28,8 +28,6 @@ A web-based Crime Portal developed using Java and Spring Boot to manage crime-re
 
 ## 📸 Screenshots
 
-Add your actual project screenshots to the `screenshots` folder.
-
 <!-- Replace these placeholders with your actual screenshots -->
 
 | Page | Screenshot |
