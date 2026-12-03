@@ -34,10 +34,10 @@ Add your actual project screenshots to the `screenshots` folder.
 
 | Page | Screenshot |
 |---|---|
-| Home Page | `screenshots/home.png` |
-| Add Crime | `screenshots/add-crime.png` |
-| View Crime | `screenshots/view-crime.png` |
-| Update Case | `screenshots/update-case.png` |
+| Home Page | `screenshot/home.png` |
+| Add Crime | `screenshot/add-crime.png` |
+| View Crime | `screenshot/view-crime.png` |
+| Update Case | `screenshot/update-crime.png` |
 
 ## ⚙️ Installation and Setup
 
